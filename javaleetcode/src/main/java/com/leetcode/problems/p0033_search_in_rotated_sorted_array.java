@@ -185,9 +185,9 @@ public class p0033_search_in_rotated_sorted_array {
             // Binary search that ignores mid's true value and chooses which way to go based on the representative element from each group.
             if ( val == target) {
                 return mid;
-            } else if (val > target) { // means target at mid's right we should go right.
+            } else if (val > target) { // means target at mid's left we should go left.
                 r = mid - 1;
-            }else { // means target at mid's left we should go left.
+            }else { // means target at mid's right we should go right.
                 l = mid + 1;
             }
         }
